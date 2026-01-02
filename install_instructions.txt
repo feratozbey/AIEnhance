@@ -1,0 +1,32 @@
+Real-ESRGAN Installation Instructions
+======================================
+
+Run these commands in order:
+
+1. Uninstall any failed attempts:
+   pip uninstall basicsr realesrgan -y
+
+2. Install dependencies first:
+   pip install opencv-python numpy torch torchvision
+
+3. Install basicsr:
+   pip install basicsr
+
+4. Install facexlib (required for realesrgan):
+   pip install facexlib
+
+5. Install gfpgan (also required):
+   pip install gfpgan
+
+6. Finally, install realesrgan from GitHub:
+   pip install realesrgan
+
+Alternative (if above fails):
+   pip install git+https://github.com/xinntao/Real-ESRGAN.git
+
+---
+
+If you still get errors, try:
+   pip install --upgrade pip setuptools wheel
+
+Then repeat steps 2-6.
